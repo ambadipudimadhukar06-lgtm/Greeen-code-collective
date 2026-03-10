@@ -1,2 +1,2 @@
-# Greeen-code-collective
+# Green-code-collective
 PulseGuard AI – Intelligent Blood Pressure Prediction System
